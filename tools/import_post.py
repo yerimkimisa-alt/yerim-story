@@ -91,6 +91,10 @@ def main():
         missing.append(f"{n}: {cap}")
         return ""
     main_md = re.sub(r"^\[이미지 (\d+)\]\s*\n캡션:\s*(.+)$", img, main_md, flags=re.M)
+    # 캡션 없는 자리표시(예: "[이미지 7] (촬영 필요 — 컷 확보 전 비움)")는 사이트에 글자로 새지 않게 지운다
+    for m in re.finditer(r"^\[이미지 (\d+)\].*$", main_md, flags=re.M):
+        missing.append(f"{m.group(1)}: (캡션 없는 자리표시) {m.group(0)[:60]}")
+    main_md = re.sub(r"^\[이미지 \d+\].*$\n?", "", main_md, flags=re.M)
     main_md = main_md.replace("utm_source=naverblog", "utm_source=story")
     main_md = re.sub(r"\n{3,}", "\n\n", main_md).strip()
     # description = 첫 문단 요약(200자)
