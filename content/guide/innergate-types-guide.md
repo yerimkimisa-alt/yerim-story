@@ -5,7 +5,7 @@ description: 현관중문을 알아보면 3연동과 슬라이딩 이야기가 �
 category: innergate
 keywords: [현관중문, 32평아파트, 레일없는중문, 양방향중문, 3연동중문, 뉴밸런스도어, 예림중문, 중문종류, 슬라이딩중문, 자기부상자동문]
 date: 2026-09-26
-updated: 2026-10-02
+updated: 2026-12-05
 published_at: 2026-09-26T12:57
 source: yerim-blog/posts/20260926_innergate-types-guide/post.md
 main_keyword: 현관중문 종류
@@ -34,7 +34,7 @@ products: [alma-sliding, rian-sliding, rian-swing-door, rian-pivot-door, new-bal
 
 ## 연동, 문 여러 장이 함께 움직입니다
 
-연동은 문 여러 장이 이어져 한쪽으로 겹치며 열리는 방식입니다. 홈페이지가 베스트셀러로 소개하는 슈퍼 슬림 3연동은 슬림 프레임에 이중 모헤어를 쓰고, 양방향 댐퍼와 잠금장치를 옵션으로 고를 수 있습니다. 연동은 열어도 겹친 문짝이 한쪽에 남아, 실제 지나다니는 폭은 개구부 폭보다 좁아집니다. 슈퍼 슬림 반자동 3연동은 셀프클로징 기능이 있는 3연동이고, 슈퍼 슬림 4연동도 있습니다. 더 넓은 폭에는 [리안 200 3연동 상부구동](https://www.yerim.net/kor/products/products-view.html?uid=2143&utm_source=story&utm_medium=post&utm_campaign=innergate-types-guide)과 6연동 상부구동이 있고, 6연동은 [벨리니와 함께한 80평형 리빙룸](https://blog.naver.com/yerimdoor/223827589251)에 쓰였습니다.
+연동은 문 여러 장이 이어져 한쪽으로 겹치며 열리는 방식입니다. 홈페이지가 베스트셀러로 소개하는 슈퍼 슬림 3연동은 양방향 댐퍼와 잠금장치를 옵션으로 고를 수 있습니다. 닫히는 부분에는 복강과 모헤어를 함께 달았죠(2024 예림 소식). 연동은 열어도 겹친 문짝이 한쪽에 남아, 실제 지나다니는 폭은 개구부 폭보다 좁아집니다. 같은 라인에 셀프클로징이 되는 반자동 3연동과 4연동도 있습니다. 더 넓은 폭에는 [리안 200 3연동 상부구동](https://www.yerim.net/kor/products/products-view.html?uid=2143&utm_source=story&utm_medium=post&utm_campaign=innergate-types-guide)과 6연동 상부구동이 있고, 6연동은 [벨리니와 함께한 80평형 리빙룸](https://blog.naver.com/yerimdoor/223827589251)에 쓰였습니다.
 
 <figure><img src="/img/innergate-types-guide/6.jpg" alt="슈퍼 슬림 3연동 — 10평 원룸, 얇은 프레임으로 나눈 공간" loading="lazy"><figcaption>슈퍼 슬림 3연동 — 10평 원룸, 얇은 프레임으로 나눈 공간</figcaption></figure>
 
@@ -122,7 +122,7 @@ products: [alma-sliding, rian-sliding, rian-swing-door, rian-pivot-door, new-bal
 | 리안 200 간살 슬라이딩 도어 | NG(유리 없는 모델) W 540~1,200 × H ~2,500, T 42 |
 | LED 무드 도어 | 리안 LED YSL-200 LED, 전구색 LED, 도어 W 750~1,300 × H 1,500~2,500 × T 42 |
 | 프레임리스 글래스 슬라이딩 도어 | 벽 고정형 · 천장 고정형 모두 W 780~1,100 × H ~2,400, 유리 10T 강화 단층(하드웨어만 따로 주문할 때 적용 유리 8T 가능) |
-| 슈퍼 슬림 3연동 | 20mm 슬림 프레임, 불소 · 아노다이징 도장, 이중 모헤어로 외풍 · 소음 · 미세먼지 차단. 도어 W 300~1,000 × H 1,500~2,400 × T 26 / 문틀 W 900~2,400 |
+| 슈퍼 슬림 3연동 | 20mm 슬림 프레임, 불소 · 아노다이징 도장, 복강 · 모헤어로 외풍 · 소음 · 미세먼지 차단. 도어 W 300~1,000 × H 1,500~2,400 × T 26 / 문틀 W 900~2,400 |
 | 슈퍼 슬림 반자동 3연동 | 도어 W 405~605 × H 400~2,400 × T 33, 문틀 24×123 |
 | 슈퍼 슬림 4연동 | 기존 연동 도어보다 얇은 20mm 프레임. 도어 W 300~1,000 × H 1,500~2,400 × T 26 / 목재 문틀 W 1,800~3,000 × H 1,800~2,400, 30×148 |
 | 리안 200 3연동 / 6연동 상부구동 | 상·하부 레일이 보이지 않는 구조, 댐핑 · 고사양 롤러. 도어 W 650~1,000 × H ~2,700 × T 42, 개구부 H ~2,795 × T 136 · 천장 매립형, 상부 금속 보강 필수 |
